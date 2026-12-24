@@ -154,7 +154,7 @@ python3 -m http.server 8000   # 이 폴더에서 실행 후 http://localhost:800
   - UI: 랜딩 가로 넘침 0(390·320·EN/JA/ZH), 빈 입력·글자 없음·12자 초과 오류, 결과 애니메이션 후 점수 97, 피라미드 줄·칸·베이스 색 구분, 뒤집어 보기(점수 31·이름 순서·피라미드 첫 칸), 관계 전환, 계산 과정 표, 글자별 획수 자모 분해, 결과 카드 PNG 1080×1350(이름 숨김 카드 별도 생성), 공유 링크 복사(`#r=97-31-friend`, 이름 없음), 공유 링크 열기(이름 없이 97점·천생연분·친구), 잘못된 해시 → 랜딩, 404·privacy(4개 국어 전환).
   - 언어: KO/EN/JA/ZH 버튼 전환 시 점수·해시 유지, html lang·제목·등급·버튼·고지 번역. 자동 감지 ja-JP→ja, en-US→en, zh-CN→zh, ko-KR→ko와 `?lang=` 반영.
   - 개인정보: 결과 주소·공유 링크에 이름 없음, 모든 네트워크 요청 URL·본문에 이름/해시 없음, GA4 collect의 `dl`은 `origin + pathname`뿐(`#r=`·이름 0건).
-- **라이브 GitHub Pages 390×844 검증**: `work/namematch/live_verify.py` (결과 `work/namematch/live_result.txt`).
+- **라이브 GitHub Pages 390×844 검증: 55검사 55 통과** (`work/namematch/live_verify.py`, 결과 `work/namematch/live_result.txt`, 콘솔 오류 0 · 페이지 오류 0 · 실패 응답 0, 요청 호스트는 github.io·googletagmanager·google-analytics뿐). 랜딩·계산 결과(97%·`#r=97-31-friend`)·피라미드·뒤집어 보기·카드 PNG 1080×1350·공유 링크·EN/JA/ZH 전환·공유 결과 화면·자동 감지 ja·privacy 4개 국어·정적 자산 200·꼬리물기 6개 링크 200 확인.
 - 스크린샷: `assets/namematch/namematch_landing_390.png`, `assets/namematch/namematch_result_390.png`, `assets/namematch/namematch_card.png` (그 외 EN/JA/ZH·공유·privacy·전체 페이지 캡처 포함).
 
 ## 알려진 한계
