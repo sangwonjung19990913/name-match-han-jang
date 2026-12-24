@@ -1,0 +1,456 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>이름 궁합 한 장 — 학창 시절 공책 속 이름 궁합, 진짜 획수 피라미드로</title>
+  <meta name="description" content="두 사람 이름의 실제 획수를 한 글자씩 번갈아 놓고 피라미드로 더해 보는 무료 이름 궁합. 한글 자모 획수·영어·가나·한자를 지원하고, 입력한 이름은 기기 안에서만 계산해요. 로그인 없이 10초.">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#172040">
+  <meta name="color-scheme" content="light">
+  <link rel="canonical" href="https://sangwonjung19990913.github.io/name-match-han-jang/">
+  <link rel="alternate" hreflang="ko" href="https://sangwonjung19990913.github.io/name-match-han-jang/">
+  <link rel="alternate" hreflang="en" href="https://sangwonjung19990913.github.io/name-match-han-jang/?lang=en">
+  <link rel="alternate" hreflang="ja" href="https://sangwonjung19990913.github.io/name-match-han-jang/?lang=ja">
+  <link rel="alternate" hreflang="zh" href="https://sangwonjung19990913.github.io/name-match-han-jang/?lang=zh">
+  <link rel="alternate" hreflang="x-default" href="https://sangwonjung19990913.github.io/name-match-han-jang/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css?v=20261224-1">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="이름 궁합 한 장">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:title" content="이름 궁합 한 장 — 학창 시절 공책 속 그 이름 궁합">
+  <meta property="og:description" content="두 이름의 실제 획수를 번갈아 놓고 피라미드로 더해 보는 무료 이름 궁합. 한글·영어·일어·중어, 로그인 없이 10초.">
+  <meta property="og:url" content="https://sangwonjung19990913.github.io/name-match-han-jang/">
+  <meta property="og:image" content="https://sangwonjung19990913.github.io/name-match-han-jang/assets/og-share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="이름 궁합 한 장 — 학창 시절 공책 속 이름 궁합, 진짜 획수 피라미드로">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="이름 궁합 한 장 — 학창 시절 공책 속 그 이름 궁합">
+  <meta name="twitter:description" content="두 이름의 실제 획수를 번갈아 놓고 피라미드로 더해 보는 무료 이름 궁합.">
+  <meta name="twitter:image" content="https://sangwonjung19990913.github.io/name-match-han-jang/assets/og-share.jpg">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://sangwonjung19990913.github.io/name-match-han-jang/#website",
+        "name": "이름 궁합 한 장",
+        "url": "https://sangwonjung19990913.github.io/name-match-han-jang/",
+        "inLanguage": "ko",
+        "description": "두 사람 이름의 실제 획수를 피라미드로 더해 보는 무료 이름 궁합."
+      },
+      {
+        "@type": "WebApplication",
+        "name": "이름 궁합 한 장",
+        "url": "https://sangwonjung19990913.github.io/name-match-han-jang/",
+        "applicationCategory": "GameApplication",
+        "operatingSystem": "Web",
+        "inLanguage": "ko",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+        "description": "학창 시절 공책에서 하던 이름 궁합을 한글 자모 획수·영어 알파벳 숫자·가나·한자 획수로 계산하는 재미용 무료 웹서비스. 이름은 브라우저 안에서만 계산합니다."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "이름 궁합 점수는 어떻게 계산되나요?",
+            "acceptedAnswer": { "@type": "Answer", "text": "두 이름의 글자마다 획수를 세서 한 글자씩 번갈아 놓고, 이웃한 두 수를 더해 일의 자리만 남기는 일을 마지막 두 숫자가 남을 때까지 반복해요. 마지막 두 숫자를 이어 붙인 00~99가 점수예요. 예를 들어 민(7)·지(4)·수(4)·영(5)이면 7 4 4 5 → 1 8 9 → 9 7, 97%예요." }
+          },
+          {
+            "@type": "Question",
+            "name": "한글 말고 영어·일본어·중국어 이름도 되나요?",
+            "acceptedAnswer": { "@type": "Answer", "text": "네. 한글은 초성·중성·종성을 나눠 실제 획수를 더하고, 영문은 알파벳 숫자(A=1·B=2…I=9·J=1…)를, 일본어는 히라가나·가타카나 획수표와 주요 인명 한자 획수표를, 중국어는 주요 간체 한자 획수표를 써요. 표에 없는 한자는 유니코드 코드값을 1~9로 접어 계산해요." }
+          },
+          {
+            "@type": "Question",
+            "name": "입력한 이름이 저장되거나 전송되나요?",
+            "acceptedAnswer": { "@type": "Answer", "text": "아니에요. 이름은 브라우저 메모리 안에서만 계산되고 서버·방문 통계·주소 어디에도 보내지 않아요. 방문 통계(Google Analytics 4)에는 페이지 경로만 익명으로 집계해요. 새로고침하면 이름은 바로 사라져요." }
+          },
+          {
+            "@type": "Question",
+            "name": "결과 링크를 보내면 이름도 보이나요?",
+            "acceptedAnswer": { "@type": "Answer", "text": "아니에요. 공유 링크에는 점수와 관계만 담기고 이름은 담기지 않아요. 결과 카드 이미지에 이름을 넣고 싶지 않으면 '카드에 이름 표시'를 끄고 저장하면 돼요." }
+          },
+          {
+            "@type": "Question",
+            "name": "점수가 높으면 연애가 잘 되나요?",
+            "acceptedAnswer": { "@type": "Answer", "text": "이 이름 궁합은 학창 시절 공책에서 하던 재미있는 놀이예요. 실제 관계를 예측하거나 판단하는 도구가 아니에요. 점수와 상관없이 서로를 알아 가는 마음이 제일 중요해요." }
+          },
+          {
+            "@type": "Question",
+            "name": "결과 카드 이미지는 어떻게 저장하나요?",
+            "acceptedAnswer": { "@type": "Answer", "text": "결과 화면의 '결과 카드 저장 (PNG)'을 누르면 1080×1350 PNG 카드가 내 기기에 저장돼요. 그림은 브라우저 안에서 만들어지고 어디에도 업로드하지 않아요." }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <!-- 방문 통계: Google Analytics 4 — analytics.js 가 gtag.js 를 불러오며, 주소에서 쿼리스트링과 #해시(#r=94-83-love)를 뗀 페이지 경로만 보냄 -->
+  <script src="analytics.js?v=20261224-ga1"></script>
+</head>
+<body data-view="home">
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">본문으로 건너뛰기</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./" id="brand-link" aria-label="이름 궁합 한 장 — 처음으로">
+        <svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+          <rect width="48" height="48" rx="14" fill="#172040"/>
+          <path d="M24 38.5S12.6 31.6 12.6 23.6C12.6 19.5 15.9 16.3 19.6 16.3c1.9 0 3.5 1 4.4 2.4.9-1.4 2.5-2.4 4.4-2.4 3.7 0 7 3.2 7 7.3 0 8-11.4 14.9-11.4 14.9z" fill="#FF8FA3"/>
+          <circle cx="35.5" cy="13" r="2.4" fill="#FFD166"/>
+        </svg>
+        <span class="brand-text">이름 궁합 한 장</span>
+      </a>
+      <div class="lang-bar" role="group" aria-label="언어 선택" data-i18n-aria="a11y.lang">
+        <button type="button" class="lang-btn" data-lang-btn="ko">KO</button>
+        <button type="button" class="lang-btn" data-lang-btn="en">EN</button>
+        <button type="button" class="lang-btn" data-lang-btn="ja">JA</button>
+        <button type="button" class="lang-btn" data-lang-btn="zh">中</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HOME ============ -->
+    <section id="view-home" class="view">
+
+      <section class="hero container">
+        <p class="section-kicker" data-i18n="hero.kicker">학창 시절 공책 귀퉁이, 그 계산</p>
+        <h1 class="hero-title"><span data-i18n="hero.title1">우리 이름,</span> <span class="hl" data-i18n="hero.title2">몇 점일까?</span></h1>
+        <p class="hero-lead" data-i18n="hero.lead">두 이름을 한 글자씩 번갈아 놓고, 이웃한 획수를 더해 한 자리씩 내려가요. 마지막에 남는 두 숫자가 바로 오늘의 이름 궁합!</p>
+
+        <div class="preview-card" aria-hidden="true">
+          <div class="preview-head">
+            <span class="preview-tag" data-i18n="hero.pvTag">예시</span>
+            <span class="preview-names" id="pv-names">민수 × 지영</span>
+            <span class="preview-badge" id="pv-grade">천생연분</span>
+          </div>
+          <div class="preview-score"><span id="pv-score">97</span><span class="pct">%</span></div>
+          <div class="preview-pyramid" id="pv-pyramid"></div>
+        </div>
+      </section>
+
+      <section class="container">
+        <form class="card form-card" id="match-form" novalidate>
+          <div class="field-grid">
+            <label class="field" for="name-a">
+              <span class="field-label" data-i18n="form.mine">내 이름</span>
+              <input id="name-a" name="nameA" type="text" maxlength="24" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="next" placeholder="예: 민수" data-i18n-ph="form.minePh">
+            </label>
+            <span class="x-mark" aria-hidden="true">×</span>
+            <label class="field" for="name-b">
+              <span class="field-label" data-i18n="form.theirs">상대 이름</span>
+              <input id="name-b" name="nameB" type="text" maxlength="24" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go" placeholder="예: 지영" data-i18n-ph="form.theirsPh">
+            </label>
+          </div>
+          <p class="field-hint" data-i18n="form.hint">한글·English·日本語·中文 이름 모두 돼요</p>
+
+          <fieldset class="rel-fieldset">
+            <legend class="field-label" data-i18n="form.rel">두 사람은?</legend>
+            <div class="rel-chips" id="rel-chips">
+              <button type="button" class="rel-chip is-on" data-rel="love" aria-pressed="true"><span data-i18n="rel.love">연인·썸</span></button>
+              <button type="button" class="rel-chip" data-rel="friend" aria-pressed="false"><span data-i18n="rel.friend">친구</span></button>
+              <button type="button" class="rel-chip" data-rel="family" aria-pressed="false"><span data-i18n="rel.family">가족</span></button>
+              <button type="button" class="rel-chip" data-rel="work" aria-pressed="false"><span data-i18n="rel.work">동료</span></button>
+            </div>
+          </fieldset>
+
+          <p class="form-error" id="form-error" role="alert" hidden></p>
+          <button type="submit" class="btn btn-primary btn-lg btn-block" data-i18n="form.submit">이름 궁합 보기 ✏️</button>
+          <p class="privacy-note"><span class="lock" aria-hidden="true">🔒</span> <span data-i18n="form.privacy">입력한 이름은 이 브라우저 안에서만 계산돼요. 서버로 보내지 않고, 주소에도 남기지 않아요.</span></p>
+        </form>
+      </section>
+
+      <section class="container section" id="how">
+        <h2 class="section-title" data-i18n="how.title">이렇게 계산해요</h2>
+        <ol class="steps">
+          <li class="step card">
+            <span class="step-num">1</span>
+            <div>
+              <h3 class="step-title" data-i18n="how.s1t">이름을 자모로 나눠 획수를 세요</h3>
+              <p class="step-desc" data-i18n="how.s1d">한글은 초성·중성·종성의 실제 획수를 더해요. 민 = ㅁ(4) + ㅣ(1) + ㄴ(2) = 7</p>
+            </div>
+          </li>
+          <li class="step card">
+            <span class="step-num">2</span>
+            <div>
+              <h3 class="step-title" data-i18n="how.s2t">두 이름을 한 글자씩 번갈아 놓아요</h3>
+              <p class="step-desc" data-i18n="how.s2d">민수 → 7, 4 · 지영 → 4, 5 → 7 4 4 5</p>
+            </div>
+          </li>
+          <li class="step card">
+            <span class="step-num">3</span>
+            <div>
+              <h3 class="step-title" data-i18n="how.s3t">이웃한 두 숫자를 더해 일의 자리만 내려요</h3>
+              <p class="step-desc" data-i18n="how.s3d">7+4=11 → 1. 한 칸씩 줄어들다 마지막에 남는 두 숫자가 점수(00~99)예요!</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="container section" id="stroke-chart">
+        <h2 class="section-title" data-i18n="table.title">한글 자모 획수표</h2>
+        <div class="card chart-card">
+          <p class="jamo-label" data-i18n="table.cons">자음</p>
+          <ul class="jamo-chips">
+            <li><b>ㄱ</b><span>2</span></li><li><b>ㄲ</b><span>4</span></li><li><b>ㄴ</b><span>2</span></li><li><b>ㄷ</b><span>3</span></li><li><b>ㄸ</b><span>6</span></li><li><b>ㄹ</b><span>5</span></li><li><b>ㅁ</b><span>4</span></li><li><b>ㅂ</b><span>4</span></li><li><b>ㅃ</b><span>8</span></li><li><b>ㅅ</b><span>2</span></li><li><b>ㅆ</b><span>4</span></li><li><b>ㅇ</b><span>1</span></li><li><b>ㅈ</b><span>3</span></li><li><b>ㅉ</b><span>6</span></li><li><b>ㅊ</b><span>4</span></li><li><b>ㅋ</b><span>3</span></li><li><b>ㅌ</b><span>4</span></li><li><b>ㅍ</b><span>4</span></li><li><b>ㅎ</b><span>3</span></li>
+          </ul>
+          <p class="jamo-label" data-i18n="table.vow">모음</p>
+          <ul class="jamo-chips">
+            <li><b>ㅏ</b><span>2</span></li><li><b>ㅐ</b><span>3</span></li><li><b>ㅑ</b><span>3</span></li><li><b>ㅒ</b><span>4</span></li><li><b>ㅓ</b><span>2</span></li><li><b>ㅔ</b><span>3</span></li><li><b>ㅕ</b><span>3</span></li><li><b>ㅖ</b><span>4</span></li><li><b>ㅗ</b><span>2</span></li><li><b>ㅘ</b><span>4</span></li><li><b>ㅙ</b><span>5</span></li><li><b>ㅚ</b><span>3</span></li><li><b>ㅛ</b><span>3</span></li><li><b>ㅜ</b><span>2</span></li><li><b>ㅝ</b><span>4</span></li><li><b>ㅞ</b><span>5</span></li><li><b>ㅟ</b><span>3</span></li><li><b>ㅠ</b><span>3</span></li><li><b>ㅡ</b><span>1</span></li><li><b>ㅢ</b><span>2</span></li><li><b>ㅣ</b><span>1</span></li>
+          </ul>
+          <p class="small-note" data-i18n="table.note">겹자모(ㄲ·ㅆ 등)·겹모음(ㅘ·ㅢ 등)·받침 겹자모(ㄺ·ㅄ 등)는 기본 자모 획수를 더해 계산해요. 영문은 A=1·B=2…I=9·J=1… 알파벳 숫자, 일본어는 가나 획수표와 주요 인명 한자 획수표, 중국어는 주요 간체 한자 획수표를 써요. 표에 없는 한자는 유니코드 코드값을 1~9로 접어 계산해요.</p>
+        </div>
+      </section>
+
+      <section class="container section" id="faq">
+        <h2 class="section-title" data-i18n="faq.title">자주 묻는 질문</h2>
+        <details class="faq-item">
+          <summary data-i18n="faq.q1">이름 궁합 점수는 어떻게 계산되나요?</summary>
+          <p data-i18n="faq.a1">두 이름의 글자마다 획수를 세서 한 글자씩 번갈아 놓고, 이웃한 두 수를 더해 일의 자리만 남기는 일을 마지막 두 숫자가 남을 때까지 반복해요. 마지막 두 숫자를 이어 붙인 00~99가 점수예요. 이름을 부르는 순서(A×B)와 뒤집은 순서(B×A)의 점수가 달라질 수 있어요.</p>
+        </details>
+        <details class="faq-item">
+          <summary data-i18n="faq.q2">한글 말고 영어·일본어·중국어 이름도 되나요?</summary>
+          <p data-i18n="faq.a2">네. 한글은 초성·중성·종성을 나눠 실제 획수를 더하고, 영문은 알파벳 숫자(A=1·B=2…I=9·J=1…)를, 일본어는 히라가나·가타카나 획수표와 주요 인명 한자 획수표를, 중국어는 주요 간체 한자 획수표를 써요. 표에 없는 한자는 유니코드 코드값을 1~9로 접어 계산해요.</p>
+        </details>
+        <details class="faq-item">
+          <summary data-i18n="faq.q3">입력한 이름이 저장되거나 전송되나요?</summary>
+          <p data-i18n="faq.a3">아니에요. 이름은 브라우저 메모리 안에서만 계산되고 서버·방문 통계·주소 어디에도 보내지 않아요. 방문 통계(Google Analytics 4)에는 페이지 경로만 익명으로 집계해요. 새로고침하면 이름은 바로 사라져요.</p>
+        </details>
+        <details class="faq-item">
+          <summary data-i18n="faq.q4">결과 링크를 보내면 이름도 보이나요?</summary>
+          <p data-i18n="faq.a4">아니에요. 공유 링크에는 점수와 관계만 담기고 이름은 담기지 않아요. 결과 카드 이미지에 이름을 넣고 싶지 않으면 ‘카드에 이름 표시’를 끄고 저장하면 돼요.</p>
+        </details>
+        <details class="faq-item">
+          <summary data-i18n="faq.q5">점수가 높으면 연애가 잘 되나요?</summary>
+          <p data-i18n="faq.a5">이 이름 궁합은 학창 시절 공책에서 하던 재미있는 놀이예요. 실제 관계를 예측하거나 판단하는 도구가 아니에요. 점수와 상관없이 서로를 알아 가는 마음이 제일 중요해요.</p>
+        </details>
+        <details class="faq-item">
+          <summary data-i18n="faq.q6">결과 카드 이미지는 어떻게 저장하나요?</summary>
+          <p data-i18n="faq.a6">결과 화면의 ‘결과 카드 저장 (PNG)’을 누르면 1080×1350 PNG 카드가 내 기기에 저장돼요. 그림은 브라우저 안에서 만들어지고 어디에도 업로드하지 않아요.</p>
+        </details>
+      </section>
+
+      <section class="container section" id="home-next">
+        <h2 class="section-title" data-i18n="next.title">다음 테스트 해보기</h2>
+        <div class="next-grid">
+          <a class="next-card" href="https://sangwonjung19990913.github.io/saju-han-jang/match.html" target="_blank" rel="noopener">
+            <span class="next-ico" aria-hidden="true">🔮</span>
+            <span class="next-body"><strong data-i18n="next.sajuT">사주 한 장 · 둘이 궁합</strong><small data-i18n="next.sajuD">생년월일로 보는 두 사람 궁합</small></span>
+            <span class="next-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="next-card" href="https://sangwonjung19990913.github.io/match16-han-jang/" target="_blank" rel="noopener">
+            <span class="next-ico" aria-hidden="true">💘</span>
+            <span class="next-body"><strong data-i18n="next.m16T">16유형 연애 궁합</strong><small data-i18n="next.m16D">나랑 잘 맞는 남자·여자 유형</small></span>
+            <span class="next-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="next-card" href="https://sangwonjung19990913.github.io/attachment-han-jang/" target="_blank" rel="noopener">
+            <span class="next-ico" aria-hidden="true">🫂</span>
+            <span class="next-body"><strong data-i18n="next.attT">애착유형 한 장</strong><small data-i18n="next.attD">불안·회피로 보는 내 관계</small></span>
+            <span class="next-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="next-card" href="https://sangwonjung19990913.github.io/egogram-han-jang/" target="_blank" rel="noopener">
+            <span class="next-ico" aria-hidden="true">🧠</span>
+            <span class="next-body"><strong data-i18n="next.egoT">에고그램 한 장</strong><small data-i18n="next.egoD">5가지 자아로 보는 성격 테스트</small></span>
+            <span class="next-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+        <p class="next-chips">
+          <a class="chip" href="https://sangwonjung19990913.github.io/enneagram-han-jang/" target="_blank" rel="noopener" data-i18n="next.chipEnn">에니어그램 한 장</a>
+          <a class="chip" href="https://sangwonjung19990913.github.io/seonghyang-han-jang/" target="_blank" rel="noopener" data-i18n="next.chipSeong">성향 한 장 (19+)</a>
+        </p>
+        <p class="linktree-line"><a href="https://linktr.ee/gogo26337" target="_blank" rel="noopener" data-i18n="next.all">다른 무료 테스트 보기 → linktr.ee/gogo26337</a></p>
+      </section>
+    </section>
+
+    <!-- ============ RESULT ============ -->
+    <section id="view-result" class="view" hidden>
+      <div class="container result-wrap">
+        <button type="button" class="btn btn-ghost btn-back" id="btn-back" data-i18n="result.back">← 다시 하기</button>
+
+        <div class="result-hero card" id="result-hero">
+          <p class="section-kicker" data-i18n="result.kicker">이름 궁합 결과</p>
+          <p class="result-names" id="result-names">민수 × 지영</p>
+          <p class="result-rel" id="result-rel">연인·썸</p>
+          <div class="score-wrap" aria-live="polite">
+            <span class="score-num" id="result-score">0</span><span class="score-pct">%</span>
+          </div>
+          <div class="grade-badge" id="result-grade">천생연분</div>
+          <p class="result-line" id="result-line"></p>
+          <p class="rel-tip" id="result-tip"></p>
+          <div class="order-toggle">
+            <button type="button" class="btn btn-tiny" id="btn-swap" data-i18n="result.swap">A×B ↔ B×A 뒤집어 보기</button>
+            <span class="order-scores" id="order-scores"></span>
+          </div>
+        </div>
+
+        <section class="card pyramid-card">
+          <h2 class="card-title" data-i18n="pyramid.title">획수 피라미드</h2>
+          <p class="card-lead" data-i18n="pyramid.lead">맨 윗줄(두 이름의 획수)에서 시작해 한 칸씩 내려왔어요. 이웃한 두 수를 더해 일의 자리만 남긴 결과예요.</p>
+          <div class="pyramid" id="pyramid" aria-live="polite"></div>
+          <button type="button" class="btn btn-tiny" id="btn-skip-anim" data-i18n="pyramid.skip">바로 보기</button>
+          <details class="pyramid-table-wrap">
+            <summary data-i18n="pyramid.table">계산 과정 표로 보기</summary>
+            <div class="table-scroll"><table class="pyramid-table" id="pyramid-table"></table></div>
+          </details>
+        </section>
+
+        <section class="card breakdown-card">
+          <h2 class="card-title" data-i18n="breakdown.title">글자별 획수</h2>
+          <div class="breakdown" id="breakdown"></div>
+        </section>
+
+        <section class="card save-card">
+          <h2 class="card-title" data-i18n="save.title">결과 저장하기</h2>
+          <div class="save-row">
+            <button type="button" class="btn btn-primary" id="btn-card" data-i18n="save.card">결과 카드 저장 (PNG)</button>
+            <label class="check-label" for="chk-names"><input type="checkbox" id="chk-names" checked> <span data-i18n="save.names">카드에 이름 표시</span></label>
+          </div>
+          <div class="save-row">
+            <button type="button" class="btn" id="btn-share" data-i18n="save.share">결과 링크 복사</button>
+            <span class="copy-ok" id="copy-ok" hidden data-i18n="save.copied">복사됐어요!</span>
+          </div>
+          <p class="small-note" data-i18n="save.note">링크에는 점수와 관계만 담겨요. 이름은 담기지 않아요. 카드 그림도 브라우저 안에서만 만들어져요.</p>
+        </section>
+
+        <section class="card items-card" id="result-items" aria-labelledby="items-title">
+          <div class="items-head">
+            <span class="ad-chip" data-i18n="shop.chip">[광고] · 쿠팡 파트너스</span>
+            <h2 class="items-title" id="items-title" data-i18n="shop.title">이 결과와 함께 보면 좋은 것</h2>
+            <p class="items-lead" data-i18n="shop.lead">이름을 적고 마음을 전할 때 곁들여 볼 만한 편지지·문답 노트·다이어리 세 가지예요.</p>
+          </div>
+          <ul class="item-list">
+            <li class="item">
+              <a class="item-thumb" href="https://link.coupang.com/a/jJIiBAnpXo?subId=namematch" target="_blank" rel="sponsored noopener noreferrer" tabindex="-1" aria-hidden="true">
+                <img src="assets/namematch/items/letter.jpg" alt="" width="440" height="440" loading="lazy">
+              </a>
+              <div class="item-body">
+                <p class="item-name" data-i18n="shop.i1name">무해해 예쁜 고급 편지지 8p + 편지봉투 4p + 실링 왁스 스티커 4p 세트, 4종 세트</p>
+                <p class="item-meta" data-i18n="shop.i1meta">로켓배송 · 6,900원 · 리뷰 161개</p>
+                <a class="item-link" href="https://link.coupang.com/a/jJIiBAnpXo?subId=namematch" target="_blank" rel="sponsored noopener noreferrer" data-item-id="letter"><span data-i18n="shop.buy">보러 가기</span> <span aria-hidden="true">→</span></a>
+              </div>
+            </li>
+            <li class="item">
+              <a class="item-thumb" href="https://link.coupang.com/a/jJIjYBY4uO?subId=namematch" target="_blank" rel="sponsored noopener noreferrer" tabindex="-1" aria-hidden="true">
+                <img src="assets/namematch/items/note.jpg" alt="" width="318" height="318" loading="lazy">
+              </a>
+              <div class="item-body">
+                <p class="item-name" data-i18n="shop.i2name">우리둘 커플문답 알콩달콩 초급편 노트, 2개</p>
+                <p class="item-meta" data-i18n="shop.i2meta">로켓배송 · 11,400원 (1개당 5,700원) · 리뷰 193개</p>
+                <a class="item-link" href="https://link.coupang.com/a/jJIjYBY4uO?subId=namematch" target="_blank" rel="sponsored noopener noreferrer" data-item-id="note"><span data-i18n="shop.buy">보러 가기</span> <span aria-hidden="true">→</span></a>
+              </div>
+            </li>
+            <li class="item">
+              <a class="item-thumb" href="https://link.coupang.com/a/jJIlGScTue?subId=namematch" target="_blank" rel="sponsored noopener noreferrer" tabindex="-1" aria-hidden="true">
+                <img src="assets/namematch/items/diary.jpg" alt="" width="440" height="440" loading="lazy">
+              </a>
+              <div class="item-body">
+                <p class="item-name" data-i18n="shop.i3name">리드홈 하드케이스 만년 다이어리 노트북, 핑크, 2개</p>
+                <p class="item-meta" data-i18n="shop.i3meta">로켓배송 · 10,780원 (1개당 5,390원) · 리뷰 1,183개</p>
+                <a class="item-link" href="https://link.coupang.com/a/jJIlGScTue?subId=namematch" target="_blank" rel="sponsored noopener noreferrer" data-item-id="diary"><span data-i18n="shop.buy">보러 가기</span> <span aria-hidden="true">→</span></a>
+              </div>
+            </li>
+          </ul>
+          <p class="items-note" data-i18n="shop.note">가격·리뷰는 2026년 12월 24일 확인 기준이며 바뀔 수 있어요. 아이템은 선택지를 소개하는 것으로, 특정 효과를 보장하지 않아요.</p>
+          <p class="items-disclosure" data-i18n="shop.disclosure">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+        </section>
+
+        <section class="next-section" id="result-next">
+          <h2 class="section-title" data-i18n="next.title">다음 테스트 해보기</h2>
+          <div class="next-grid">
+            <a class="next-card" href="https://sangwonjung19990913.github.io/saju-han-jang/match.html" target="_blank" rel="noopener">
+              <span class="next-ico" aria-hidden="true">🔮</span>
+              <span class="next-body"><strong data-i18n="next.sajuT">사주 한 장 · 둘이 궁합</strong><small data-i18n="next.sajuD">생년월일로 보는 두 사람 궁합</small></span>
+              <span class="next-arrow" aria-hidden="true">→</span>
+            </a>
+            <a class="next-card" href="https://sangwonjung19990913.github.io/match16-han-jang/" target="_blank" rel="noopener">
+              <span class="next-ico" aria-hidden="true">💘</span>
+              <span class="next-body"><strong data-i18n="next.m16T">16유형 연애 궁합</strong><small data-i18n="next.m16D">나랑 잘 맞는 남자·여자 유형</small></span>
+              <span class="next-arrow" aria-hidden="true">→</span>
+            </a>
+            <a class="next-card" href="https://sangwonjung19990913.github.io/attachment-han-jang/" target="_blank" rel="noopener">
+              <span class="next-ico" aria-hidden="true">🫂</span>
+              <span class="next-body"><strong data-i18n="next.attT">애착유형 한 장</strong><small data-i18n="next.attD">불안·회피로 보는 내 관계</small></span>
+              <span class="next-arrow" aria-hidden="true">→</span>
+            </a>
+            <a class="next-card" href="https://sangwonjung19990913.github.io/egogram-han-jang/" target="_blank" rel="noopener">
+              <span class="next-ico" aria-hidden="true">🧠</span>
+              <span class="next-body"><strong data-i18n="next.egoT">에고그램 한 장</strong><small data-i18n="next.egoD">5가지 자아로 보는 성격 테스트</small></span>
+              <span class="next-arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+          <p class="next-chips">
+            <a class="chip" href="https://sangwonjung19990913.github.io/enneagram-han-jang/" target="_blank" rel="noopener" data-i18n="next.chipEnn">에니어그램 한 장</a>
+            <a class="chip" href="https://sangwonjung19990913.github.io/seonghyang-han-jang/" target="_blank" rel="noopener" data-i18n="next.chipSeong">성향 한 장 (19+)</a>
+          </p>
+          <p class="linktree-line"><a href="https://linktr.ee/gogo26337" target="_blank" rel="noopener" data-i18n="next.all">다른 무료 테스트 보기 → linktr.ee/gogo26337</a></p>
+        </section>
+
+        <p class="result-foot-note" data-i18n="footer.disc">재미로 보는 오락용 · 실제 관계를 판단하는 도구가 아니에요.</p>
+      </div>
+    </section>
+
+    <!-- ============ SHARED ============ -->
+    <section id="view-shared" class="view" hidden>
+      <div class="container result-wrap">
+        <div class="result-hero card">
+          <p class="section-kicker" data-i18n="shared.kicker">공유받은 이름 궁합 결과</p>
+          <p class="result-rel" id="shared-rel">연인·썸</p>
+          <div class="score-wrap" aria-live="polite">
+            <span class="score-num" id="shared-score">0</span><span class="score-pct">%</span>
+          </div>
+          <div class="grade-badge" id="shared-grade"></div>
+          <p class="result-line" id="shared-line"></p>
+          <p class="rel-tip" id="shared-tip"></p>
+          <p class="order-scores" id="shared-orders"></p>
+          <p class="small-note" data-i18n="shared.note">이 링크에는 점수와 관계만 담겨 있고, 이름은 담기지 않아요. 같은 이름으로 다시 계산하면 같은 점수가 나와요.</p>
+          <button type="button" class="btn btn-primary btn-lg btn-block" id="btn-shared-go" data-i18n="shared.cta">내 이름으로도 해보기 ✏️</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="next-grid" id="footer-next">
+        <a class="next-card" href="https://sangwonjung19990913.github.io/saju-han-jang/match.html" target="_blank" rel="noopener">
+          <span class="next-ico" aria-hidden="true">🔮</span>
+          <span class="next-body"><strong data-i18n="next.sajuT">사주 한 장 · 둘이 궁합</strong><small data-i18n="next.sajuD">생년월일로 보는 두 사람 궁합</small></span>
+          <span class="next-arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="next-card" href="https://sangwonjung19990913.github.io/match16-han-jang/" target="_blank" rel="noopener">
+          <span class="next-ico" aria-hidden="true">💘</span>
+          <span class="next-body"><strong data-i18n="next.m16T">16유형 연애 궁합</strong><small data-i18n="next.m16D">나랑 잘 맞는 남자·여자 유형</small></span>
+          <span class="next-arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="next-card" href="https://sangwonjung19990913.github.io/attachment-han-jang/" target="_blank" rel="noopener">
+          <span class="next-ico" aria-hidden="true">🫂</span>
+          <span class="next-body"><strong data-i18n="next.attT">애착유형 한 장</strong><small data-i18n="next.attD">불안·회피로 보는 내 관계</small></span>
+          <span class="next-arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="next-card" href="https://sangwonjung19990913.github.io/egogram-han-jang/" target="_blank" rel="noopener">
+          <span class="next-ico" aria-hidden="true">🧠</span>
+          <span class="next-body"><strong data-i18n="next.egoT">에고그램 한 장</strong><small data-i18n="next.egoD">5가지 자아로 보는 성격 테스트</small></span>
+          <span class="next-arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
+      <p class="footer-disc" data-i18n="footer.disc">재미로 보는 오락용 · 실제 관계를 판단하는 도구가 아니에요.</p>
+      <p class="footer-links"><a href="privacy.html" data-i18n="footer.privacy">개인정보 처리방침</a><span class="dot" aria-hidden="true">·</span><a href="https://linktr.ee/gogo26337" target="_blank" rel="noopener">linktr.ee/gogo26337</a></p>
+      <p class="footer-copy">© 2026 이름 궁합 한 장</p>
+    </div>
+  </footer>
+
+  <script src="i18n.js?v=20261224-1"></script>
+  <script src="app.js?v=20261224-1"></script>
+</body>
+</html>
